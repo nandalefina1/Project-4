@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asisten Komunikasi Tuna Rungu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Asisten Komunikasi</h1>
+        <p>Ubah ucapan singkat menjadi teks besar dan visual isyarat dasar.</p>
+
+        <button id="startButton" class="mic-button">
+            <i class="fas fa-microphone"></i>
+        </button>
+        
+        <p id="status" class="status-text">Ketuk mikrofon untuk mulai berbicara</p>
+
+        <div class="output-box" id="text-output-container">
+            <h2>Teks yang Diucapkan:</h2>
+            <p id="text-output">...</p>
+        </div>
+
+        <div class="output-box" id="sign-output-container">
+            <h2>Visual Bahasa Isyarat:</h2>
+            <div id="sign-output">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
